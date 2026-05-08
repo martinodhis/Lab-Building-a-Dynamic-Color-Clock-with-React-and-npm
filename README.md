@@ -82,6 +82,9 @@ bash
 if it fail use ctrl + d  for it to terminate the ssession and allow to continue working on your project
 for you to continue working on terminal
 
+# NOTE ,
+i have added afolder named "screenshot" with an image showing how the clock look in real time .
+
 
 
 
