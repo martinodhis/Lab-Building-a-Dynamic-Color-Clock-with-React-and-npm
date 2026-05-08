@@ -76,9 +76,10 @@ bash
 - git commit -m "Initial commit: Dynamic color clock with React and date-fns"
 
 # NOTE
-- to server from run and return to the terminal ,
+- to stop server from run and return to the terminal ,
 bash
--press ctrl + c
+-press ctrl + c 
+if it fail use ctrl + d  for it to terminate the ssession and allow to continue working on your project
 for you to continue working on terminal
 
 
